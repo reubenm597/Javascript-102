@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Javascript Events</title>
+       <link rel="stylesheet" href="styles/styles.css">
+    </head>
+    <body>
+<h1>Introduction</h1>
+<p>Javascript Events...</p>
+
+<!--1.Inline event handlers-->
+<button onclick="alert('Button Clicked')">Click Me 1</button>
+<button id="myButton">Click Me 2</button>
+<p onmouseover="this.style.color='red'" onmouseout="this.style.color='black'">Hover Over This Text</p>
+   
+<!--2.DOM property method-->
+<!--Event Listener Method-->
+
+<button id="thirdButton">Click Me 3</button>
+<p id="output">Waiting...</p>
+<input type="text" id="inputBox" placeholder="Type Something">
+
+
+
+<!--//Interactive elements; 1. Toggle-->
+<button onclick="toggleTheme()">Toggle Dark Mode</button>
+
+<!--Drag & Drop-->
+<div id="dropzone">Drop Here</div>
+<img src="https://images.pexels.com/photos/3721307/pexels-photo-3721307.jpeg" 
+draggable="true" 
+id="dragItem"
+alt="Draggable Image">
+
+
+
+<!--Form Validation-->
+<form onsubmit="return validateSignUp">
+    <input type="text" id="username" placeholder="Enter your username"><br/>
+    <input type="email" id="email" placeholder="Enter your email"><br/>
+    <button type="submit">Submit</button>
+
+</form>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
